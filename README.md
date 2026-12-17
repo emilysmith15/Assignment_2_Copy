@@ -3,7 +3,7 @@ This is my GitHub for Assignment 2!
 
 # Data
 
-This repository contains two sets of raw Citi Bike data. Both are stored in /data. Both datasets pulled from [CitiBikeNYC.com]([(https://citibikenyc.com/system-data)]). The rows of data are each individual Citi Bike ride, so there is a lot of data. 
+This repository contains two sets of raw Citi Bike data. Both are stored in /data. Both datasets pulled from [CitiBikeNYC.com][(https://citibikenyc.com/system-data)]. The rows of data are each individual Citi Bike ride, so there is a lot of data. 
 
 1. Data from June of each year from 2013-2026. This data has already been cleaned and concatonated (during Assignment 1). The resulting data can be found in /outcomes in a file called all_data.csv. The initial cleaning can be found in Citibike_June_2.ipynb. 
 
