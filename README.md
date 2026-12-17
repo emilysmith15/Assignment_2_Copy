@@ -17,9 +17,9 @@ A sample of this cleaned data can be found in /samples, called monthly_data_samp
 
 
 This repository also contains three other sets of raw data. These can all be found in /data.
-1. Data from Citi Bike prices over time from 2013-2026. This data was created manually using the WayBackMachine to historically record the prices of Citi Bike memberships and rides during June of each year from 2013-2026. It was cleaned in [Google Sheets]([url](https://docs.google.com/spreadsheets/d/1HC-RvzQG8hfanHNgON3_KNfROoOyJRSwBKGm7tKgCaU/edit?usp=sharing)) and is called citi_bike_prices.csv
+1. Data from Citi Bike prices over time from 2013-2026. This data was created manually using the WayBackMachine to historically record the prices of Citi Bike memberships and rides during June of each year from 2013-2026. It was cleaned in [Google Sheets](https://docs.google.com/spreadsheets/d/1HC-RvzQG8hfanHNgON3_KNfROoOyJRSwBKGm7tKgCaU/edit?usp=sharing) and is called citi_bike_prices.csv
 2. Geo Data of NYC's Community Districts. This data contains NYC's community district geojson data. It is called nyc_cds.geojson.
-3. CPI data from the US Bureau of Labor. This data was cleaned on the attached [Google Sheets]([url](https://docs.google.com/spreadsheets/d/1HC-RvzQG8hfanHNgON3_KNfROoOyJRSwBKGm7tKgCaU/edit?usp=sharing)) and is called cpi-index.csv
+3. CPI data from the US Bureau of Labor. This data was cleaned on the attached [Google Sheets](https://docs.google.com/spreadsheets/d/1HC-RvzQG8hfanHNgON3_KNfROoOyJRSwBKGm7tKgCaU/edit?usp=sharing) and is called cpi-index.csv
 
 
 # Methodology
@@ -69,7 +69,7 @@ Python 3
 
 # Licensing
 
-All code in this repository is available under the [MIT License]([url](https://opensource.org/license/MIT)). The data file in the output/ directory is available under the [[Creative Commons Attribution 4.0 International (CC BY 4.0)] ]([url](https://creativecommons.org/licenses/by/4.0/))license. All files in the data/ directory are released into the public domain.
+All code in this repository is available under the [MIT License](https://opensource.org/license/MIT). The data file in the output/ directory is available under the [[Creative Commons Attribution 4.0 International (CC BY 4.0)] ](https://creativecommons.org/licenses/by/4.0/)license. All files in the data/ directory are released into the public domain.
 
 # Feedback / Questions?
 
