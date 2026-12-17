@@ -26,6 +26,7 @@ This repository also contains three other sets of raw data. These can all be fou
 
 This repository contains three separate analyses. 
 1. Member, Ebike Rides Cost Analysis [Month_Cost_Analysis.ipynb]
+   
 This anaylsis used my second set of data (from every month from June 2025-Oct2026) and my Citi Bike prices data. I called this data into Month-Analysis_2025-26.ipynb in order to create a reduced dataset that only included data from rides done by members on e-bikes. That reduced dataset is stored in /outcomes and is called ebike_member_rides.csv (this file was too big to commit so it was deleted).
 
 I then called that data into Month_Cost_Analysis.ibynb. Here, I evaluated the percentage of rides that costed more than $3.65, the new price cap for Citi Bike rides, per month. The results are stored in /outcomes in a file called Month_Cost_Analysis.csv
@@ -33,6 +34,7 @@ I then called that data into Month_Cost_Analysis.ibynb. Here, I evaluated the pe
 I also evaluated the monthly mean and median price of rides in order to add to my cost analysis. The results are stored in /outcomes in a file called Mean&MedianCost-Per_Month.csv.
 
 2. Dock Analysis [Year_Citi_Bike_Docks.ipynb]
+   
 This analysis used my first set of data (from every June from 2013-2026). Here I evaluated the average annual rate of change in number of Citi Bike docking stations for each of New York's community districts, using the "start_lat" and "start_lng" (the columns representing the latitude and longitude of the different docks that rides began at). The analysis is stored in Year_Citi_Bike_Docs.ipynb and the results are stored in /outcomes in a file called Year_Dock_Changes.csv. 
 
 I also created a dataset for the next analysis called Year_Docks_Per_Year.csv. This dataset contains the total number of Citi Bike docks that were in each commuinty district for every year from 2013-2026. 
@@ -40,6 +42,7 @@ I also created a dataset for the next analysis called Year_Docks_Per_Year.csv. T
 Caveats: Because this analysis only used the June of each year, it must be accounted for that there is a potential for a dock missing from the analysis because no one took a Citi Bike ride starting at that dock during that month. 
 
 3. Duration Regression [Year_Citi_Bike_LR.ipynb]
+   
 This analysis used my first set of data (from every June from 2013-2026), Citi Bike prices data, cpi data and data created in the last analysis called Year_Docks_Per_Year.csv. Here, I used a linear regression to determine the relationship between yearly Citi Bike membership prices changes and the average duration of Citi Bike rides, while controlling for the number of Citi Bike docks that were available and inflation. 
 
 I did another linear regression to determine the relationship between per minute Citi E-Bike price changes and the average duration of Citi Bike rides, while controlling for the number of Citi Bike docks that were available and inflation. However, because of the price structure, I was only able to evaluate for 2020 and afterwards. 
