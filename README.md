@@ -37,7 +37,7 @@ This analysis used my first set of data (from every June from 2013-2026). Here I
 
 I also created a dataset for the next analysis called Year_Docks_Per_Year.csv. This dataset contains the total number of Citi Bike docks that were in each commuinty district for every year from 2013-2026. 
 
-    Caveats: Because this analysis only used the June of each year, it must be accounted for that there is a potential for a dock missing from the analysis because no one took a Citi Bike ride starting at that dock during that month. 
+Caveats: Because this analysis only used the June of each year, it must be accounted for that there is a potential for a dock missing from the analysis because no one took a Citi Bike ride starting at that dock during that month. 
 
 3. Duration Regression [Year_Citi_Bike_LR.ipynb]
 This analysis used my first set of data (from every June from 2013-2026), Citi Bike prices data, cpi data and data created in the last analysis called Year_Docks_Per_Year.csv. Here, I used a linear regression to determine the relationship between yearly Citi Bike membership prices changes and the average duration of Citi Bike rides, while controlling for the number of Citi Bike docks that were available and inflation. 
