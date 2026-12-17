@@ -13,7 +13,7 @@ A sample of this cleaned data can be found in /samples, called all_data_sample.c
 
 A sample of this cleaned data can be found in /samples, called monthly_data_sample.csv.
 
-* A sample of what the raw data looks like can be found in /samples, called data_2019_sample.csv and data_2026_sample.csv.
+A sample of what the raw data looks like can be found in /samples, called data_2019_sample.csv and data_2026_sample.csv.
 
 
 This repository also contains three other sets of raw data. These can all be found in /data.
